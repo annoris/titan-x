@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 68" fill="none" role="img" aria-label="TITAN X — Grade-5 Titanium 3D Flagship">
+  <rect width="290" height="68" rx="14" fill="#09090B" />
+  <rect x="0.75" y="0.75" width="288.5" height="66.5" rx="13.25" stroke="#E5DDD0" stroke-opacity="0.22" stroke-width="1.5" />
+  <g transform="translate(24, 15)">
+    <rect width="38" height="38" rx="9" fill="#18181B" stroke="#E5DDD0" stroke-opacity="0.4" stroke-width="1.4" />
+    <path d="M9 11H29V15H21.2V28H16.8V15H9V11Z" fill="#E5DDD0" />
+    <circle cx="27.5" cy="26" r="2.8" fill="#2997FF" />
+    <text x="52" y="21" fill="#F4F4F5" font-family="system-ui, -apple-system, sans-serif" font-size="21" font-weight="700" letter-spacing="5.5">TITAN X</text>
+    <text x="53" y="34" fill="#A1A1AA" font-family="system-ui, -apple-system, sans-serif" font-size="8.2" font-weight="600" letter-spacing="2.6">AEROSPACE GRADE-5 TITANIUM</text>
+  </g>
+</svg>
