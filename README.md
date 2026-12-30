@@ -9,13 +9,13 @@
 </p>
 
 <p align="center">
-  <a href="https://annoris.github.io/titan-x/">
-    <img src="https://img.shields.io/badge/%F0%9F%9A%80%20Launch%20Live%20Interactive%203D%20Flagship-%E2%86%92%20annoris.github.io%2Ftitan--x-2997FF?style=for-the-badge&labelColor=09090B" alt="Launch Live Interactive 3D Flagship" />
+  <a href="https://annorisfdez.github.io/titan-x/">
+    <img src="https://img.shields.io/badge/%F0%9F%9A%80%20Launch%20Live%20Interactive%203D%20Flagship-%E2%86%92%20annorisfdez.github.io%2Ftitan--x-2997FF?style=for-the-badge&labelColor=09090B" alt="Launch Live Interactive 3D Flagship" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://annoris.github.io/titan-x/"><img src="https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-2997FF?style=flat-square&logo=githubpages&logoColor=white" alt="Live Demo" /></a>
+  <a href="https://annorisfdez.github.io/titan-x/"><img src="https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-2997FF?style=flat-square&logo=githubpages&logoColor=white" alt="Live Demo" /></a>
   <img src="https://img.shields.io/badge/WebGL-Three.js%20%2B%20R3F%20%2B%20Drei-18181B?style=flat-square&logo=threedotjs&logoColor=E5DDD0" alt="Three.js & R3F" />
   <img src="https://img.shields.io/badge/Motion-GSAP%203%20%2B%20ScrollTrigger-09090B?style=flat-square&logo=greensock&logoColor=88CE02" alt="GSAP ScrollTrigger" />
   <img src="https://img.shields.io/badge/React-18%20%2B%20Vite%205-09090B?style=flat-square&logo=react&logoColor=61DAFB" alt="React + Vite" />
@@ -23,7 +23,7 @@
 </p>
 
 <p align="center">
-  <a href="https://annoris.github.io/titan-x/"><strong>🚀 Launch Live Interactive 3D Flagship → https://annoris.github.io/titan-x/</strong></a>
+  <a href="https://annorisfdez.github.io/titan-x/"><strong>🚀 Launch Live Interactive 3D Flagship → https://annorisfdez.github.io/titan-x/</strong></a>
 </p>
 
 ---
@@ -31,7 +31,7 @@
 ## Live Motion Preview
 
 <p align="center">
-  <a href="https://annoris.github.io/titan-x/">
+  <a href="https://annorisfdez.github.io/titan-x/">
     <img src="titan-x/titan-x-demo.gif" alt="TITAN X Pro Interactive 3D Walkthrough — Full-Bleed Video Hero, GSAP Highlights Carousel, 3D Titanium Finish & Size Switcher, Forged Titanium Story & T17 Ultra Silicon" width="100%" />
   </a>
 </p>
@@ -91,5 +91,5 @@ See [`ARCHITECTURE.md`](./ARCHITECTURE.md) for the two-branch GitHub Pages topol
 ---
 
 <p align="center">
-  TITAN X Pro · <a href="https://annoris.github.io/titan-x/">Explore the 3D Flagship Live</a>
+  TITAN X Pro · <a href="https://annorisfdez.github.io/titan-x/">Explore the 3D Flagship Live</a>
 </p>
